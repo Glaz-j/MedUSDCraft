@@ -26,12 +26,25 @@ All methods use the identical locked generation model (`gpt-6.2-sol`, `--reasoni
 
 ---
 
-## Key Technical Contributions
+## Methodology: Three Pillars of `MedSpec-HSI`
 
-1. **Engine-Grounded Schema Card (`harness/newton_usd_schema_card.md`)**: Source-verified USD-to-Newton/MJWarp attribute mappings (`mjc:solref` RAW vs `REFSAFE`, `mjc:solimp`, `mjc:condim=6`, `newton:armature` / `mjc:armature`, `mjc:damping` radian units).
-2. **Sampled-Feedback Revolute Armature Stability Law**: Extends `USDCraft v2`'s frequency stability bound ($\omega \Delta t \le 0.5$) with discrete velocity-feedback inertia $J_{\mathrm{target}} = \max\!\left(\frac{k}{(0.5/\Delta t)^2},\, b\Delta t\right)$, breaking the 10-round `0/9` revolute Test deadlock (`0/9 → 6/9`; synthetic light-rod control `0/9 → 9/9`).
-3. **Multi-Instance Cross-Regeneration Non-Inferiority Gate + Safety Margin**: Evaluates every HSI commit across independent paired Dev pools (`Set A + Set B`) with `0.50 mm/s` settle headroom, boosting same-spec cross-regeneration Full Gate retention from `20%` to `100%`.
-4. **Guidance-to-Gate Promotion & Rigid-Body Watertight Audit**: Promotes coplanar bearing/COM checks, rigid-body welded closed-solid audits, perturbed 25-pose kinematic sweeps, and polygonal inner-bore compensation into hard offline checks (`12/12` prismatic Action SR, `4/4` prismatic Full Gate).
+`MedSpec-HSI` restructures the Harness Self-Improvement loop around three tightly coupled stages—**Propose → Verify → Generalize**—each directly targeting a fundamental failure mode of vanilla HSI under tight-tolerance, noisy physics simulation:
+
+```text
+Vanilla HSI Failure Modes                      MedSpec-HSI Three Pillars
+─────────────────────────────────────────      ──────────────────────────────────────────────────────
+1. Black-box binary errors, schema hallucination  ──▶  [Propose]    Physics-Observable Attribution & Grounded Routing
+2. Sparse-reward deadlock, sim/OOD variance       ──▶  [Verify]     Deadlock-Free, Low-Variance Stratified Gating
+3. Single-instance overfitting, soft prompt drift ──▶  [Generalize] Multi-Instance Margin Evolution & Gate Promotion
+```
+
+1. **`[Propose]` Physics-Observable Attribution & Grounded Routing**: Upgrades black-box binary error codes to quantitative micro-physics telemetry (6-axis settle velocity breakdown, transient vs. steady floor penetration, joint stall stroke), grounds the action space in a source-verified **Newton 1.6.1 / MJWarp 3.12.0 USD Schema Card** (`harness/newton_usd_schema_card.md`) + synthetic physical probes, and pairs negative memory with anti-stall target routing (`Exp-5.8 → Exp-5.9: +13.0 pp`; `Exp-5.16: 74.1%`).
+2. **`[Verify]` Deadlock-Free, Low-Variance Stratified Gating**: Replaces all-or-nothing batch commits (which deadlock at `0/54` in `Exp-5.4`) with atomic stratified lexicographic & family-aggregated non-inferiority gating, hardened by `K=3` paired verification, `USD-Diff` no-op rejection, fast offline dry-run unit tests, and strict out-of-scope artifact reuse (`0` out-of-scope drift or timeout false-negatives in `Exp-5.16`).
+3. **`[Generalize]` Multi-Instance Margin Evolution & Gate Promotion**: Evaluates commits across independent paired Dev pools (`Set A + Set B`) with `0.50 mm/s` settle safety headroom (lifting same-spec cross-regeneration Full Gate retention from `20%` in `Exp-5.13` to `100%` in `Exp-5.14`), promotes effective soft prompt rules into hard offline `sim_free_checks.py` gates (rigid-body welded watertight audits, perturbed 25-pose sweeps, polygonal inner-bore compensation), and employs Dev-only warm-start curriculum evolution to eliminate cold-start rule-recovery variance (`Exp-5.15 → Exp-5.16`).
+
+### Key Empirical Physics Findings
+- **Sampled-Feedback Revolute Armature Law (`Exp-5.16`)**: Synthetic low-inertia rod probes reveal that frequency stability ($\omega \Delta t \le 0.5$) alone is insufficient under sampled velocity feedback (`0/9` light rods). Enforcing $J_{\mathrm{target}} = \max\!\left(\frac{k}{(0.5/\Delta t)^2},\, b\Delta t\right)$ with matched passive critical damping lifts synthetic light rods to `9/9` and breaks the 10-round `0/9` revolute Holdout Test deadlock (`0/9 → 6/9`; `12/12` prismatic Action SR & `4/4` prismatic Full Gate).
+- **Discrete First-Contact Penetration Lower Bound (`Exp-5.17`)**: A 364-configuration synthetic drop scan at `240 Hz × 2 substeps (dt = 1/480 s)` confirms that high-speed drop impact penetrates `1.455 mm` in a single discrete step prior to first solver contact response (`> 1.0 mm` floor tolerance), bounding asset-side tuning and establishing `Exp-5.16` as the asset-side optimum under the locked evaluator.
 
 ---
 
