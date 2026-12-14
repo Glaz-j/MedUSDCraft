@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "case_id": "int_sterile_box",
+  "visual_tolerance_mm": 0.2,
+  "kind": "joint",
+  "body_mm": [
+    160.0,
+    100.0,
+    45.0
+  ],
+  "joint_type": "PhysicsRevoluteJoint",
+  "limits_deg": [
+    0.0,
+    110.0
+  ],
+  "angular_tolerance_deg": 0.2,
+  "min_stroke_ratio": 0.95,
+  "prompt": "A rigid 160 mm by 100 mm by 45 mm sterile surgical instrument box, measured across the closed outer envelope, with a single hinged rigid flip lid. It has a revolute hinge along one rear edge, with closed at 0 degrees and an opening hard stop at 110 degrees.",
+  "source": "new",
+  "exp5_1_sha256": "9c5407deb0f6e68769d842e5882ff76038b2c5b719520e571901929e80b67eda",
+  "mass_kg_by_role": {
+    "base": [
+      0.12,
+      1.5
+    ],
+    "child": [
+      0.065,
+      0.8
+    ]
+  },
+  "friction_range": [
+    0.1,
+    1.2
+  ]
+}

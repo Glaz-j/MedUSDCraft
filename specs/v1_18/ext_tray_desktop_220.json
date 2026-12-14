@@ -1,0 +1,70 @@
+{
+  "case_id": "ext_tray_desktop_220",
+  "split": "Test",
+  "schema_version": "1.0",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "family": "tray",
+  "kind": "tray",
+  "body_mm": [
+    220.0,
+    150.0,
+    22.0
+  ],
+  "slots": [
+    {
+      "center_cross_mm": -36,
+      "width_mm": 18,
+      "length_mm": 172,
+      "depth_mm": 12
+    },
+    {
+      "center_cross_mm": 0,
+      "width_mm": 14,
+      "length_mm": 172,
+      "depth_mm": 12
+    },
+    {
+      "center_cross_mm": 36,
+      "width_mm": 12,
+      "length_mm": 172,
+      "depth_mm": 12
+    }
+  ],
+  "targets": [
+    {
+      "id": "cylinder_15",
+      "slot": 0,
+      "profile": "cylinder",
+      "width_mm": 15.0,
+      "length_mm": 32.0,
+      "height_mm": 15.0
+    },
+    {
+      "id": "bar_12",
+      "slot": 1,
+      "profile": "bar",
+      "width_mm": 12.0,
+      "length_mm": 45.0,
+      "height_mm": 8.0
+    },
+    {
+      "id": "bar_10",
+      "slot": 2,
+      "profile": "bar",
+      "width_mm": 10.0,
+      "length_mm": 45.0,
+      "height_mm": 8.0
+    }
+  ],
+  "mass_kg_by_role": {
+    "fixture": [
+      0.2,
+      6.0
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, visible geometry and enabled Newton collision geometry. A rigid 220 by 150 by 22 mm desktop sorting tray for short instruments. Exactly three parallel straight closed-ended rectangular channels along X, centered at Y=-36, 0, +36 mm relative to center. The channels have clear inside widths 18, 14, and 12 mm in that order, each 172 mm long and 12 mm deep. Thick, flat continuous bottoms. Model the tray only; cylinder/bar gauges are supplied independently."
+}

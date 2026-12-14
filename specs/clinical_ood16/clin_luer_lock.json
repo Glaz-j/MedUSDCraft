@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_luer_lock",
+  "split": "ClinicalOOD",
+  "family": "peg",
+  "kind": "peg",
+  "visual_tolerance_mm": 0.2,
+  "base_mm": [
+    60.0,
+    60.0,
+    26.0
+  ],
+  "guard_height_mm": 26.0,
+  "pin_diameter_mm": 10.0,
+  "pin_length_mm": 48.0,
+  "blind_depth_mm": 20.0,
+  "bore_mm": 12.0,
+  "diametral_clearance_mm": 2.0,
+  "friction_range": [
+    0.2,
+    1.0
+  ],
+  "min_depth_mm": 18.0,
+  "mass_kg_by_role": {
+    "fixture": [
+      0.05,
+      1.5
+    ],
+    "pin": [
+      0.015,
+      0.08
+    ]
+  },
+  "radial_bore_chamfer_max_mm": 0.1,
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A clinical Luer-lock medical fluid connector assembly for benchtop mating: a 60mm x 60mm x 26mm white/medical-blue flanged female Luer manifold hub base with a centered cylindrical 12mm diameter, 20mm deep precision mating bore, fluted ergonomic grip wings, and a separate matching 10mm diameter, 48mm long translucent male Luer syringe-tip connector plug with a ribbed blue locking collar."
+}

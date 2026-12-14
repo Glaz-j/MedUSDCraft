@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_kidney_dish",
+  "split": "ClinicalOOD",
+  "family": "tray",
+  "kind": "tray",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.15,
+    1.0
+  ],
+  "body_mm": [
+    210.0,
+    110.0,
+    24.0
+  ],
+  "slots": [
+    {
+      "center_mm": [
+        0.0,
+        -18.0
+      ],
+      "width_mm": 16.0,
+      "length_mm": 160.0,
+      "depth_mm": 12.0
+    },
+    {
+      "center_mm": [
+        0.0,
+        18.0
+      ],
+      "width_mm": 16.0,
+      "length_mm": 160.0,
+      "depth_mm": 12.0
+    }
+  ],
+  "mass_kg_by_role": {
+    "fixture": [
+      0.12,
+      2.0
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A classic brushed stainless-steel surgical kidney dish (emesis basin) tray (210mm X by 110mm Y by 24mm Z) with smooth rolled clinical rim edges and two parallel 16mm wide x 160mm long x 12mm deep contoured internal instrument resting channels on a solid continuous floor."
+}

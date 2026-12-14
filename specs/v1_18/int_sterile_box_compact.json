@@ -1,0 +1,35 @@
+{
+  "case_id": "int_sterile_box_compact",
+  "split": "Test",
+  "schema_version": "1.0",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "family": "revolute",
+  "kind": "joint",
+  "joint_type": "PhysicsRevoluteJoint",
+  "limits_deg": [
+    0.0,
+    95.0
+  ],
+  "angular_tolerance_deg": 0.2,
+  "min_stroke_ratio": 0.95,
+  "mass_kg_by_role": {
+    "base": [
+      0.001,
+      2.0
+    ],
+    "child": [
+      0.0005,
+      1.5
+    ]
+  },
+  "body_mm": [
+    110.0,
+    70.0,
+    34.0
+  ],
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, visible geometry and enabled Newton collision geometry. A rigid compact sterile medical instrument box, closed outer envelope 110 by 70 by 34 mm. A hollow tray with sidewalls and a rigid hinged flip lid. Exactly one revolute joint at the rear, limits 0 degrees closed and 95 degrees open, complete unobstructed sweep with no lid-sidewall material interference."
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_laryngoscope",
+  "split": "ClinicalOOD",
+  "family": "revolute",
+  "kind": "joint",
+  "joint_type": "PhysicsRevoluteJoint",
+  "limits_deg": [
+    0.0,
+    90.0
+  ],
+  "angular_tolerance_deg": 0.2,
+  "min_stroke_ratio": 0.95,
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "mass_kg_by_role": {
+    "base": [
+      0.08,
+      0.4
+    ],
+    "child": [
+      0.02,
+      0.15
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. An ICU Macintosh direct laryngoscope: a knurled cylindrical satin stainless-steel battery handle with a flat stable resting side and a curved flanged Macintosh intubation blade coupled at the distal hook-on hinge by a single revolute joint folding smoothly from 0 degrees closed to 90 degrees working position without interpenetration."
+}

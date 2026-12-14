@@ -1,0 +1,233 @@
+{
+  "benchmark": "MedSpec-Bench",
+  "version": "1.0",
+  "protocol": "Exp-5.3 Base",
+  "counts": {
+    "Dev": 6,
+    "Test": 12,
+    "All": 18,
+    "trajectories_per_asset": 3
+  },
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "source_dev_report_sha256": "ba8da8cfba414f97972383c676fa22adf5404eb80920c623de60be9b428e75b4",
+  "policy": "Seal candidate and dependency hashes before seeded Test probes. Dev reuses archived assets and scores.",
+  "cases": [
+    {
+      "case_id": "ext_peg_5mm",
+      "split": "Dev",
+      "family": "peg",
+      "original_case_id": "ext_peg_5mm",
+      "spec_path": "exp5_2/specs/ext_peg_5mm.json",
+      "spec_sha256": "fac7acd7c25ac8399fa0a7e03d873a1ec222cdf1d5a10d00b5d5d9d437937b46",
+      "baseline": {
+        "vanilla": {
+          "asset": "exp5_2/vanilla/ext_peg_5mm/model_newton.usdc",
+          "sha256": "2c49b28cda3c9a25b81482ac4c833d7f5c4446ecac9730649b9c63757cac9755",
+          "score": "exp5_2/holdout/vanilla/ext_peg_5mm/gate.json",
+          "score_sha256": "1b18e4da2d645a7421a9576f2cb6d47232caad69e9d8c6e358f812454d2dbaf1"
+        },
+        "rule": {
+          "asset": "exp5_2/rule/ext_peg_5mm/model_newton.usdc",
+          "sha256": "a5f191ad30d856ba9911c9981b674e2ccbbf307b4d55974db887003140edeaaf",
+          "score": "exp5_2/holdout/rule/ext_peg_5mm/gate.json",
+          "score_sha256": "05911c7225c2d7fdad2144296bee6478a5105cc1d37f26de158e641616ddb477"
+        }
+      }
+    },
+    {
+      "case_id": "ext_peg_3mm",
+      "split": "Dev",
+      "family": "peg",
+      "original_case_id": "ext_peg_3mm",
+      "spec_path": "exp5_2/specs/ext_peg_3mm.json",
+      "spec_sha256": "8f40ce8f9b405e5c10dcb4551c56dcd80580c75a5b02d8c5e0b742f9bdf9e434",
+      "baseline": {
+        "vanilla": {
+          "asset": "exp5_2/vanilla/ext_peg_3mm/model_newton.usdc",
+          "sha256": "84614836fabdf4332b63c678c76db61da5fdd733705814401eda882caad7b773",
+          "score": "exp5_2/holdout/vanilla/ext_peg_3mm/gate.json",
+          "score_sha256": "4d722500ea13e4e709731d3ba857da3fc6c318c45d6a537fda35f11caa782a5c"
+        },
+        "rule": {
+          "asset": "exp5_2/rule/ext_peg_3mm/model_newton.usdc",
+          "sha256": "b13c23ff1c2dd39811dfccf7da388c845933cebda26b7c01ed57f80ccc5176b8",
+          "score": "exp5_2/holdout/rule/ext_peg_3mm/gate.json",
+          "score_sha256": "b2870f35fce9b80538722b7a7601c62f28006ac079c22d6bc24402b8d04470d0"
+        }
+      }
+    },
+    {
+      "case_id": "ext_peg_2mm",
+      "split": "Dev",
+      "family": "peg",
+      "original_case_id": "ext_peg_2mm",
+      "spec_path": "exp5_2/specs/ext_peg_2mm.json",
+      "spec_sha256": "c0cc558b1f28dac1033e2f1dac3e1251caba91f29d934a9986cdfa10e4c2ae5f",
+      "baseline": {
+        "vanilla": {
+          "asset": "exp5_2/vanilla/ext_peg_2mm/model_newton.usdc",
+          "sha256": "6e585eed9781bc1e2202cde0ec109f43a9df099b6aa6c67e4a0ef17b47e5c5d8",
+          "score": "exp5_2/holdout/vanilla/ext_peg_2mm/gate.json",
+          "score_sha256": "8152b3bb57031cca9f499581b45e0ea2182d5854807b0213f9dca76eb45465c9"
+        },
+        "rule": {
+          "asset": "exp5_2/rule/ext_peg_2mm/model_newton.usdc",
+          "sha256": "f29deffd5691ac7d5f8abc9babf7a3c0ec3e4763f783e84a2355e40644c1fd99",
+          "score": "exp5_2/holdout/rule/ext_peg_2mm/gate.json",
+          "score_sha256": "72260e84662fe064eca45bb38f2087f5968f4bb7c18c39af256dca1d364adb8b"
+        }
+      }
+    },
+    {
+      "case_id": "ext_tray_i4h_lap",
+      "split": "Dev",
+      "family": "tray",
+      "original_case_id": "ext_tray_i4h",
+      "spec_path": "exp5_2/specs/ext_tray_i4h.json",
+      "spec_sha256": "1c77badd264033ff262ab2078a3926f2c920945cdf92728be76a1b02a64e5934",
+      "baseline": {
+        "vanilla": {
+          "asset": "exp5_2/vanilla/ext_tray_i4h/model_newton.usdc",
+          "sha256": "0e31c114dbef2576ce35cdc7e7a0b674f9905dd142ceaccc76e6cabc313020cb",
+          "score": "exp5_2/holdout/vanilla/ext_tray_i4h/gate.json",
+          "score_sha256": "7a1402cd9bdf4ff7c4d1149774b8f5737f87ffaa67b16a2f11615a771d846a04"
+        },
+        "rule": {
+          "asset": "exp5_2/rule/ext_tray_i4h/model_newton.usdc",
+          "sha256": "eb0d36554cfd2f6000ab9ef632cc935215800c3d700de601869f8daa10e5217d",
+          "score": "exp5_2/holdout/rule/ext_tray_i4h/gate.json",
+          "score_sha256": "622ab84b6e937ab97a27d7d14409f376296b86634944e91676b884760f1bf593"
+        }
+      }
+    },
+    {
+      "case_id": "int_syringe_40mm",
+      "split": "Dev",
+      "family": "prismatic",
+      "original_case_id": "int_syringe_40mm",
+      "spec_path": "exp5_2/specs/int_syringe_40mm.json",
+      "spec_sha256": "0867f13f245ec7e43aaf1d03eb477e0aac7284e2a5c9a54a909f3d8a7f9a8d16",
+      "baseline": {
+        "vanilla": {
+          "asset": "exp5_2/vanilla/int_syringe_40mm/model_newton.usdc",
+          "sha256": "363f6f001764d3f718a9f7e92cd489dcbc6cb3b621fe19de1e08c000efd896fd",
+          "score": "exp5_2/holdout/vanilla/int_syringe_40mm/gate.json",
+          "score_sha256": "f2bd4d6af3e47c5919a61f69281cbeb37e35a34f7a03f3a7a2bd482026a650ca"
+        },
+        "rule": {
+          "asset": "exp5_2/rule/int_syringe_40mm/model_newton.usdc",
+          "sha256": "767c60ef9d2b818151d6086d36639030ddf80b0d9b96daa9196cb7149db03669",
+          "score": "exp5_2/holdout/rule/int_syringe_40mm/gate.json",
+          "score_sha256": "3aa9bcedc24fd9513c94757700e90f7f4757f8bc877d99f855fb18a6f845e7a4"
+        }
+      }
+    },
+    {
+      "case_id": "int_sterile_box_110",
+      "split": "Dev",
+      "family": "revolute",
+      "original_case_id": "int_sterile_box",
+      "spec_path": "exp5_2/specs/int_sterile_box.json",
+      "spec_sha256": "7cb38dcfd1f3ca165a8ec14909d683d46f5ed87599021fde9bcd2d146f746334",
+      "baseline": {
+        "vanilla": {
+          "asset": "exp5_2/vanilla/int_sterile_box/model_newton.usdc",
+          "sha256": "2487f51099c96c4d1d3b3a7962e20dc20782444768a7c5bc20f3372a0c1be4df",
+          "score": "exp5_2/holdout/vanilla/int_sterile_box/gate.json",
+          "score_sha256": "386b95816a3e5fd0f34627327be4064c0789f719936080af714166ce680691b1"
+        },
+        "rule": {
+          "asset": "exp5_2/rule/int_sterile_box/model_newton.usdc",
+          "sha256": "700a7e5a9a7524e5706bf8400faee1690771fa6c9735a2b79229cdcef94357f1",
+          "score": "exp5_2/holdout/rule/int_sterile_box/gate.json",
+          "score_sha256": "3ace2ceed20b2adba1924a6e44f5ee2fcf2ce887081454b6247d79cb75518cd3"
+        }
+      }
+    },
+    {
+      "case_id": "ext_peg_1_5mm",
+      "split": "Test",
+      "family": "peg",
+      "spec_path": "specs/medspec_v1_test/ext_peg_1_5mm.json",
+      "spec_sha256": "98520aa1d633652f91a7e7319bd7184ba3d2f68a4d4a06bc95076f9e2c2c7bcf"
+    },
+    {
+      "case_id": "ext_peg_dual_3_2mm",
+      "split": "Test",
+      "family": "peg",
+      "spec_path": "specs/medspec_v1_test/ext_peg_dual_3_2mm.json",
+      "spec_sha256": "b38dec5ae3f7178c637baecbb4aa4817b04ecb301fd7781ab67bcca5363b57cc"
+    },
+    {
+      "case_id": "ext_peg_hex_2mm",
+      "split": "Test",
+      "family": "peg",
+      "spec_path": "specs/medspec_v1_test/ext_peg_hex_2mm.json",
+      "spec_sha256": "bcc8a7433c3769550fae308275c08cf2d1d0e32363571a02e12dd87f9e93a9c3"
+    },
+    {
+      "case_id": "ext_tray_i4h_clamp",
+      "split": "Test",
+      "family": "tray",
+      "spec_path": "specs/medspec_v1_test/ext_tray_i4h_clamp.json",
+      "spec_sha256": "d8bbf44afc389efc1ae6f680b0ab828dac2f9a69638ef5244bd070be2d88112e"
+    },
+    {
+      "case_id": "ext_tray_desktop_220",
+      "split": "Test",
+      "family": "tray",
+      "spec_path": "specs/medspec_v1_test/ext_tray_desktop_220.json",
+      "spec_sha256": "52dc61a48c08a6152aa43cb1a35a8dd4eb6e6a57711b2dab333a910de7993933"
+    },
+    {
+      "case_id": "ext_tray_stepped_rack",
+      "split": "Test",
+      "family": "tray",
+      "spec_path": "specs/medspec_v1_test/ext_tray_stepped_rack.json",
+      "spec_sha256": "460cfe1651aecd17062e43f6b80c125627b6df3d3da9b411c18eacffc636d5ca"
+    },
+    {
+      "case_id": "int_syringe_5ml_25mm",
+      "split": "Test",
+      "family": "prismatic",
+      "spec_path": "specs/medspec_v1_test/int_syringe_5ml_25mm.json",
+      "spec_sha256": "eb4e45a9f7e316e99cb2119ced2c2d0baa71863ed956fd513722550c09d038fd"
+    },
+    {
+      "case_id": "int_syringe_50ml_65mm",
+      "split": "Test",
+      "family": "prismatic",
+      "spec_path": "specs/medspec_v1_test/int_syringe_50ml_65mm.json",
+      "spec_sha256": "f1e6c5a170d157311d37f8fae1bc832433b951dbcd6dd016eccc2b5df71e568b"
+    },
+    {
+      "case_id": "int_trocar_sheath_35mm",
+      "split": "Test",
+      "family": "prismatic",
+      "spec_path": "specs/medspec_v1_test/int_trocar_sheath_35mm.json",
+      "spec_sha256": "70ff7199f9fff16e6c75e5012fafadf385dd0d50b34de63a4358a56be3c8cbf7"
+    },
+    {
+      "case_id": "int_sterile_box_compact",
+      "split": "Test",
+      "family": "revolute",
+      "spec_path": "specs/medspec_v1_test/int_sterile_box_compact.json",
+      "spec_sha256": "6116bb701273c9f9aac7b8bd669458f15289a97c3db4be3a6b23ea8d35255f3c"
+    },
+    {
+      "case_id": "int_surgical_scissor",
+      "split": "Test",
+      "family": "revolute",
+      "spec_path": "specs/medspec_v1_test/int_surgical_scissor.json",
+      "spec_sha256": "5ef696fffa41ecc4a031175449d9d8c002a8486d46cf52e90bd1d802a15e7952"
+    },
+    {
+      "case_id": "int_needle_holder",
+      "split": "Test",
+      "family": "revolute",
+      "spec_path": "specs/medspec_v1_test/int_needle_holder.json",
+      "spec_sha256": "04f53f9fcd97edbc164b9c69e55125b790736b110336c1e1e2bb147537033e4e"
+    }
+  ]
+}

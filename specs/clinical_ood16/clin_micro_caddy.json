@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_micro_caddy",
+  "split": "ClinicalOOD",
+  "family": "tray",
+  "kind": "socket",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "body_mm": [
+    100.0,
+    80.0,
+    26.0
+  ],
+  "sockets": [
+    {
+      "center_mm": [
+        -24,
+        -18
+      ],
+      "width_mm": 11.0,
+      "depth_mm": 14,
+      "top_mm": 18,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        24,
+        -18
+      ],
+      "width_mm": 11.0,
+      "depth_mm": 14,
+      "top_mm": 18,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        -24,
+        18
+      ],
+      "width_mm": 11.0,
+      "depth_mm": 20,
+      "top_mm": 26,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        24,
+        18
+      ],
+      "width_mm": 11.0,
+      "depth_mm": 20,
+      "top_mm": 26,
+      "section": "circle"
+    }
+  ],
+  "section": "circle",
+  "pin_mm": 9.0,
+  "pin_length_mm": 36.0,
+  "fixed_probe": true,
+  "mass_kg_by_role": {
+    "fixture": [
+      0.06,
+      2.0
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A dental and microsurgery vertical bur/probe sterilization caddy (100mm X by 80mm Y by 26mm Z) in satin medical titanium-grey with chamfered sterile vents, a front 18mm terrace with two 11mm x 14mm deep sockets and a rear 26mm terrace with two 11mm x 20mm deep sockets on a flat base."
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "int_trocar_sheath_35mm",
+  "split": "Test",
+  "schema_version": "1.0",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "family": "prismatic",
+  "kind": "joint",
+  "joint_type": "PhysicsPrismaticJoint",
+  "stroke_mm": 35.0,
+  "limits_mm": [
+    0.0,
+    35.0
+  ],
+  "angular_tolerance_deg": 0.2,
+  "min_stroke_ratio": 0.95,
+  "mass_kg_by_role": {
+    "base": [
+      0.001,
+      2.0
+    ],
+    "child": [
+      0.0005,
+      1.5
+    ]
+  },
+  "stroke_only": true,
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, visible geometry and enabled Newton collision geometry. A simulation-only medical trocar sheath with a hollow rigid sleeve and a separate captive internal sliding core with blunt tip. Exactly one coaxial prismatic joint with 35 mm total linear stroke. Both travel directions must be unobstructed, with no material interpenetration."
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "case_id": "int_syringe_40mm",
+  "visual_tolerance_mm": 0.2,
+  "kind": "joint",
+  "joint_type": "PhysicsPrismaticJoint",
+  "stroke_mm": 40.0,
+  "min_stroke_ratio": 0.95,
+  "prompt": "A rigid articulated medical syringe with a cylindrical barrel and a prismatic sliding plunger that moves smoothly along the barrel axis with a 40mm stroke.",
+  "source": "reuse_B",
+  "exp5_1_sha256": "ca2bc0cb7b83062fd049f0354ddb063294a6d32b68ba76ce813f14309e1af4da",
+  "mass_kg_by_role": {
+    "base": [
+      0.003,
+      0.08
+    ],
+    "child": [
+      0.001,
+      0.035
+    ]
+  },
+  "friction_range": [
+    0.1,
+    1.2
+  ]
+}

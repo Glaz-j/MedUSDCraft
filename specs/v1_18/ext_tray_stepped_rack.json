@@ -1,0 +1,70 @@
+{
+  "case_id": "ext_tray_stepped_rack",
+  "split": "Test",
+  "schema_version": "1.0",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "family": "tray",
+  "kind": "socket",
+  "body_mm": [
+    100.0,
+    80.0,
+    22.0
+  ],
+  "sockets": [
+    {
+      "center_mm": [
+        -24,
+        -18
+      ],
+      "width_mm": 12.5,
+      "depth_mm": 14,
+      "top_mm": 16,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        24,
+        -18
+      ],
+      "width_mm": 12.5,
+      "depth_mm": 14,
+      "top_mm": 16,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        -24,
+        18
+      ],
+      "width_mm": 12.5,
+      "depth_mm": 20,
+      "top_mm": 22,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        24,
+        18
+      ],
+      "width_mm": 12.5,
+      "depth_mm": 20,
+      "top_mm": 22,
+      "section": "circle"
+    }
+  ],
+  "section": "circle",
+  "pin_mm": 10.0,
+  "pin_length_mm": 32.0,
+  "fixed_probe": true,
+  "mass_kg_by_role": {
+    "fixture": [
+      0.035,
+      2.0
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, visible geometry and enabled Newton collision geometry. A single rigid 100 mm X by 80 mm Y stepped medical tube rack on a continuous bench base. Low terrace (negative Y half) top at 16 mm above base; high terrace (positive Y half) top at 22 mm. Exactly four vertical circular blind holes diameter 12.5 mm, centers X=-24 and +24 mm at both Y=-18 and +18 mm. Both low terrace bores are 14 mm deep, both high are 20 mm deep; each leaves a 2 mm continuous solid floor. Make only the rack; 10 mm diameter vertical cylindrical test tubes are supplied independently."
+}

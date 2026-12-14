@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_insulin_pen",
+  "split": "ClinicalOOD",
+  "family": "prismatic",
+  "kind": "joint",
+  "joint_type": "PhysicsPrismaticJoint",
+  "stroke_mm": 30.0,
+  "min_stroke_ratio": 0.95,
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.0
+  ],
+  "mass_kg_by_role": {
+    "base": [
+      0.015,
+      0.08
+    ],
+    "child": [
+      0.005,
+      0.03
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A clinical medical insulin injection pen: a sleek medical-blue cylindrical pen body with a transparent dose-viewing cartridge barrel, pocket clip, and a smooth coaxial sliding injection plunger button at the rear moving along a 30mm prismatic stroke without interpenetration."
+}

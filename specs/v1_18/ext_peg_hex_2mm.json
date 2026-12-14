@@ -1,0 +1,44 @@
+{
+  "case_id": "ext_peg_hex_2mm",
+  "split": "Test",
+  "schema_version": "1.0",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.5,
+    1.2
+  ],
+  "family": "peg",
+  "kind": "socket",
+  "body_mm": [
+    120.0,
+    120.0,
+    25.0
+  ],
+  "sockets": [
+    {
+      "center_mm": [
+        0,
+        0
+      ],
+      "width_mm": 14,
+      "depth_mm": 20,
+      "top_mm": 25,
+      "section": "hex"
+    }
+  ],
+  "pin_mm": 12.0,
+  "pin_length_mm": 60.0,
+  "section": "hex",
+  "mass_kg_by_role": {
+    "fixture": [
+      0.25,
+      3.0
+    ],
+    "pin": [
+      0.015,
+      0.12
+    ]
+  },
+  "radial_bore_chamfer_max_mm": 0.1,
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, visible geometry and enabled Newton collision geometry. Author two separate rigid bodies (one fixture and one unconnected free pin). Use the specified top dimensions and flat blind bottoms. Make the pin 60 mm long, and static/dynamic surface friction 0.5 to 1.2. A centered hole means centered in XY. Keep radial entry chamfer at most 0.1 mm. A 120 by 120 by 25 mm medical anti-rotation fixture, with a centered REGULAR HEXAGONAL blind bore (straight six planar sides), 14 mm across flats (not across corners), depth 20 mm. Matching free rigid regular hexagonal pin is 12 mm across flats, never circular. Both profiles have a pair of flats normal to X."
+}

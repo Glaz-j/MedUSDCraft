@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_suture_tray",
+  "split": "ClinicalOOD",
+  "family": "tray",
+  "kind": "tray",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.15,
+    1.0
+  ],
+  "body_mm": [
+    220.0,
+    130.0,
+    22.0
+  ],
+  "slots": [
+    {
+      "center_mm": [
+        0.0,
+        -34.0
+      ],
+      "width_mm": 14.0,
+      "length_mm": 180.0,
+      "depth_mm": 12.0
+    },
+    {
+      "center_mm": [
+        0.0,
+        0.0
+      ],
+      "width_mm": 16.0,
+      "length_mm": 180.0,
+      "depth_mm": 12.0
+    },
+    {
+      "center_mm": [
+        0.0,
+        34.0
+      ],
+      "width_mm": 18.0,
+      "length_mm": 180.0,
+      "depth_mm": 12.0
+    }
+  ],
+  "mass_kg_by_role": {
+    "fixture": [
+      0.15,
+      2.0
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A sterile surgical suture-kit organizer tray (220mm X by 130mm Y by 22mm Z) in satin stainless steel and medical teal silicone dividers, featuring three parallel 180mm long x 12mm deep instrument slots (14mm, 16mm, and 18mm wide) on a solid continuous base."
+}

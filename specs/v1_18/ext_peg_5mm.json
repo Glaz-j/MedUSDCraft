@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "ext_peg_5mm",
+  "visual_tolerance_mm": 0.2,
+  "kind": "peg",
+  "base_mm": [
+    120.0,
+    120.0,
+    25.0
+  ],
+  "guard_height_mm": 35.0,
+  "pin_diameter_mm": 12.0,
+  "pin_length_mm": 60.0,
+  "blind_depth_mm": 20.0,
+  "bore_mm": 17.0,
+  "diametral_clearance_mm": 5.0,
+  "friction_range": [
+    0.5,
+    1.2
+  ],
+  "min_depth_mm": 18.0,
+  "prompt": "A precision medical benchtop peg-insertion fixture: a 120mm x 120mm x 25mm rigid base block with a centered cylindrical blind hole of 17mm diameter and 20mm depth, a 35mm tall safety guard wall along one edge, and a separate matching cylindrical medical peg of 12mm diameter and 60mm length.",
+  "source": "new",
+  "exp5_1_sha256": "b9b99d3cf8ac29c16b04e4f70db90fefeb4d1a9c898a4f95e47fe40538649e6e",
+  "mass_kg_by_role": {
+    "fixture": [
+      0.5,
+      2.0
+    ],
+    "pin": [
+      0.025,
+      0.09
+    ]
+  },
+  "radial_bore_chamfer_max_mm": 0.1
+}

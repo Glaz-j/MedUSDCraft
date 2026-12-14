@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_bone_caliper",
+  "split": "ClinicalOOD",
+  "family": "prismatic",
+  "kind": "joint",
+  "joint_type": "PhysicsPrismaticJoint",
+  "stroke_mm": 50.0,
+  "min_stroke_ratio": 0.95,
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.0
+  ],
+  "mass_kg_by_role": {
+    "base": [
+      0.04,
+      0.25
+    ],
+    "child": [
+      0.015,
+      0.1
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. An orthopedic surgical sliding vernier bone caliper: a brushed stainless-steel graduated main beam with a fixed curved measuring jaw and a matching sliding measuring jaw carriage with thumb rest moving smoothly along a 50mm prismatic stroke."
+}

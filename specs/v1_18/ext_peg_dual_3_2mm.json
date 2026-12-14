@@ -1,0 +1,54 @@
+{
+  "case_id": "ext_peg_dual_3_2mm",
+  "split": "Test",
+  "schema_version": "1.0",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.5,
+    1.2
+  ],
+  "family": "peg",
+  "kind": "socket",
+  "body_mm": [
+    150.0,
+    100.0,
+    30.0
+  ],
+  "sockets": [
+    {
+      "center_mm": [
+        -32,
+        0
+      ],
+      "width_mm": 15,
+      "depth_mm": 18,
+      "top_mm": 30,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        32,
+        0
+      ],
+      "width_mm": 14,
+      "depth_mm": 24,
+      "top_mm": 30,
+      "section": "circle"
+    }
+  ],
+  "pin_mm": 12.0,
+  "pin_length_mm": 60.0,
+  "section": "circle",
+  "mass_kg_by_role": {
+    "fixture": [
+      0.25,
+      3.0
+    ],
+    "pin": [
+      0.015,
+      0.12
+    ]
+  },
+  "radial_bore_chamfer_max_mm": 0.1,
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, visible geometry and enabled Newton collision geometry. Author two separate rigid bodies (one fixture and one unconnected free pin). Use the specified top dimensions and flat blind bottoms. Make the pin 60 mm long, and static/dynamic surface friction 0.5 to 1.2. A centered hole means centered in XY. Keep radial entry chamfer at most 0.1 mm. A 150 by 100 by 30 mm rectangular medical fixture, long dimension along X, with two independent circular blind bores. Relative to the footprint center, bore A is at X=-32, Y=0 mm, diameter 15 mm and depth 18 mm. Bore B is at X=+32, Y=0 mm, diameter 14 mm and depth 24 mm. One free cylindrical 12 mm pin fits both."
+}

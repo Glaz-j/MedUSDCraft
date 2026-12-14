@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_vacutainer_rack",
+  "split": "ClinicalOOD",
+  "family": "tray",
+  "kind": "socket",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "body_mm": [
+    130.0,
+    80.0,
+    26.0
+  ],
+  "sockets": [
+    {
+      "center_mm": [
+        -38,
+        -18
+      ],
+      "width_mm": 14.5,
+      "depth_mm": 20,
+      "top_mm": 26,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        0,
+        -18
+      ],
+      "width_mm": 14.5,
+      "depth_mm": 20,
+      "top_mm": 26,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        38,
+        -18
+      ],
+      "width_mm": 14.5,
+      "depth_mm": 20,
+      "top_mm": 26,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        -38,
+        18
+      ],
+      "width_mm": 14.5,
+      "depth_mm": 20,
+      "top_mm": 26,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        0,
+        18
+      ],
+      "width_mm": 14.5,
+      "depth_mm": 20,
+      "top_mm": 26,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        38,
+        18
+      ],
+      "width_mm": 14.5,
+      "depth_mm": 20,
+      "top_mm": 26,
+      "section": "circle"
+    }
+  ],
+  "section": "circle",
+  "pin_mm": 12.0,
+  "pin_length_mm": 55.0,
+  "fixed_probe": true,
+  "mass_kg_by_role": {
+    "fixture": [
+      0.08,
+      2.0
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A 6-well clinical laboratory Vacutainer blood-collection tube rack (130mm X by 80mm Y by 26mm Z) made of clean white/sky-blue medical polypropylene with side lifting handles, corner support ribs, and six 14.5mm diameter x 20mm deep precision cylindrical wells arranged in a 3x2 grid on a flat solid base."
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "int_needle_holder",
+  "split": "Test",
+  "schema_version": "1.0",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "family": "revolute",
+  "kind": "joint",
+  "joint_type": "PhysicsRevoluteJoint",
+  "limits_deg": [
+    0.0,
+    40.0
+  ],
+  "angular_tolerance_deg": 0.2,
+  "min_stroke_ratio": 0.95,
+  "mass_kg_by_role": {
+    "base": [
+      0.001,
+      2.0
+    ],
+    "child": [
+      0.0005,
+      1.5
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, visible geometry and enabled Newton collision geometry. A narrow long-handled surgical needle holder as a simulation asset, with two rigid elongated opposing jaw/handle halves and one revolute rotation joint at the pivot. 0 degrees closed, 40 degrees fully open. Encode realistic resting geometry and a jaw clearance so its solids never interpenetrate when cycled."
+}

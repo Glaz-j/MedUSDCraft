@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_ampoule_holder",
+  "split": "ClinicalOOD",
+  "family": "tray",
+  "kind": "socket",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "body_mm": [
+    110.0,
+    75.0,
+    24.0
+  ],
+  "sockets": [
+    {
+      "center_mm": [
+        -26,
+        -16
+      ],
+      "width_mm": 12.5,
+      "depth_mm": 14,
+      "top_mm": 18,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        26,
+        -16
+      ],
+      "width_mm": 12.5,
+      "depth_mm": 14,
+      "top_mm": 18,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        -26,
+        16
+      ],
+      "width_mm": 16.5,
+      "depth_mm": 18,
+      "top_mm": 24,
+      "section": "circle"
+    },
+    {
+      "center_mm": [
+        26,
+        16
+      ],
+      "width_mm": 16.5,
+      "depth_mm": 18,
+      "top_mm": 24,
+      "section": "circle"
+    }
+  ],
+  "section": "circle",
+  "pin_mm": 10.0,
+  "pin_length_mm": 36.0,
+  "fixed_probe": true,
+  "mass_kg_by_role": {
+    "fixture": [
+      0.06,
+      2.0
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A clinical anesthesia cart dual-terrace glass ampoule organizer block (110mm X by 75mm Y by 24mm Z) in medical-blue anodized aluminum: low front terrace (18mm tall) with two 12.5mm x 14mm deep wells for 2mL ampoules, and high rear terrace (24mm tall) with two 16.5mm x 18mm deep wells for 10mL ampoules on a continuous flat base."
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_hemostatic_clamp",
+  "split": "ClinicalOOD",
+  "family": "revolute",
+  "kind": "joint",
+  "joint_type": "PhysicsRevoluteJoint",
+  "limits_deg": [
+    0.0,
+    45.0
+  ],
+  "angular_tolerance_deg": 0.2,
+  "min_stroke_ratio": 0.95,
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "mass_kg_by_role": {
+    "base": [
+      0.01,
+      0.2
+    ],
+    "child": [
+      0.01,
+      0.2
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A stainless-steel surgical hemostatic forceps (Kelly clamp): two slender metallic arms with oval finger rings, proximal ratchet catch tabs, tapered serrated jaws, coupled by a single central revolute box-lock pivot opening smoothly from 0 degrees closed to 45 degrees open with clean physical clearance between the halves."
+}

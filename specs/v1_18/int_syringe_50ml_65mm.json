@@ -1,0 +1,33 @@
+{
+  "case_id": "int_syringe_50ml_65mm",
+  "split": "Test",
+  "schema_version": "1.0",
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.2
+  ],
+  "family": "prismatic",
+  "kind": "joint",
+  "joint_type": "PhysicsPrismaticJoint",
+  "stroke_mm": 65.0,
+  "limits_mm": [
+    -32.5,
+    32.5
+  ],
+  "angular_tolerance_deg": 0.2,
+  "min_stroke_ratio": 0.95,
+  "mass_kg_by_role": {
+    "base": [
+      0.001,
+      2.0
+    ],
+    "child": [
+      0.0005,
+      1.5
+    ]
+  },
+  "nominal_volume_ml": 50.0,
+  "nominal_chamber_mm": 31.295607270217072,
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, visible geometry and enabled Newton collision geometry. A rigid articulated 50 mL empty needleless medical syringe, realistic hollow cylindrical barrel and separate captive sliding plunger. One prismatic joint along the barrel with USD limits -32.5 to +32.5 mm and usable full stroke 65 mm. The nominal swept cylinder inside diameter is 31.2956 mm. Both travel directions should be unobstructed and both components physically rigid."
+}

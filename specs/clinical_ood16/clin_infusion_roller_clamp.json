@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "case_id": "clin_infusion_roller_clamp",
+  "split": "ClinicalOOD",
+  "family": "prismatic",
+  "kind": "joint",
+  "joint_type": "PhysicsPrismaticJoint",
+  "stroke_mm": 28.0,
+  "min_stroke_ratio": 0.95,
+  "visual_tolerance_mm": 0.2,
+  "friction_range": [
+    0.1,
+    1.0
+  ],
+  "mass_kg_by_role": {
+    "base": [
+      0.006,
+      0.06
+    ],
+    "child": [
+      0.003,
+      0.03
+    ]
+  },
+  "prompt": "Use meter-scale, Z-up, real positive explicit masses, realistic medical-grade visual styling (stainless steel, medical-grade polycarbonate/ABS, subtle clinical color accents), visible geometry and enabled Newton collision geometry. A clinical IV infusion tubing roller flow-regulator clamp: a white medical-grade ABS open-channel wedge housing with tubing entry notches and a ribbed medical-blue roller wheel carriage that slides smoothly along the 28mm prismatic guide track without colliding with the channel walls."
+}
