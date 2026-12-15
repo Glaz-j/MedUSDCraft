@@ -2,6 +2,7 @@
 
 **Spec-Grounded, Self-Improving Programmatic USD Asset Generation for Tight-Tolerance Medical Manipulation in Newton (`MJWarp`)**
 
+[![Paper PDF](https://img.shields.io/badge/Paper-PDF%20(main.pdf)-b31b1b)](paper/main.pdf)
 [![Assets on Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-MedUSDCraft--Assets-blue)](https://huggingface.co/datasets/GlazJ/MedUSDCraft-Assets)
 
 `MedUSDCraft` extends the programmatic simulation-ready USD asset paradigm of [NVlabs/USDCraft](https://github.com/NVlabs/USDCraft) (pinned upstream commit `8522224`, unmodified) to **millimeter-tolerance clinical medical manipulation** running on **Newton 1.6.1 / MJWarp 3.12.0**.
